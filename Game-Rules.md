@@ -1,5 +1,7 @@
 # Game Rules
 
+Single player game - the player aims to beat the dealer by getting as close to 21 as possible, without going over 21.
+
 ## Scoring
 
 Ace cards are either 1 or 11, based on the player's choice.
