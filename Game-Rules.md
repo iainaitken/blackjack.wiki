@@ -39,7 +39,7 @@ If the dealer goes bust (and the player has not) then the player wins an amount 
 
 There are three further options:
 
-### 1. Splitting pairs
+### 1. Splitting pairs
 
 If the player's first two cards are of the same denomination, they may split their hand into two separate hands. The amount of the original bet goes on one of the cards, and an equal amount must be placed as a bet on the other card.  The player plays each hand in turn, as per the rules above. If the player's original cards were a pair of aces, then then the player is dealt only one additional card per ace and may not draw any more. If a ten-card is dealt to either of those aces then the payout is equal to the bet.
 
